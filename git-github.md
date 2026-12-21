@@ -68,3 +68,36 @@ git log
 git add test.md
 git commit --amend -m "第二次提交 覆盖"
 ```
+
+**取消暂存文件**
+
+```shell
+git reset HEAD test.md
+git restore --staged test.md 建议使用这个命令
+```
+
+**撤销对文件的修改**
+
+```shell
+git restore test.md
+```
+
+**远程仓库的使用**
+
+```shell
+git remote
+```
+
+**添加远程仓库**
+
+```shell
+git remote add <shortname> <url> 
+```
+
+shortname 是指定短写的 url 代指
+
+**推送到远程仓库**
+
+```shell
+git push orgin master
+```
