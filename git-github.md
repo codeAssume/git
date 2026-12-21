@@ -76,7 +76,7 @@ git reset HEAD test.md
 git restore --staged test.md 建议使用这个命令
 ```
 
-**撤销对文件的修改**
+**撤销对文件的修改** 只清除已修改文件
 
 ```shell
 git restore test.md
