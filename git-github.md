@@ -25,3 +25,5 @@ git status
 `git add`是一个多用途命令 可以用它来跟踪新文件，暂存文件，等等。
 
 
+
+跳过暂存区 Skipping the Staging Area
