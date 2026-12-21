@@ -65,7 +65,6 @@ git log
 **撤销操作**
 
 ```shell
-git commit --amend
+git add test.md
+git commit --amend -m "第二次提交 覆盖"
 ```
-
-test
