@@ -99,5 +99,12 @@ shortname 是指定短写的 url 代指
 **推送到远程仓库**
 
 ```shell
-git push orgin master
+git push
+```
+
+**版本回滚**
+
+```shell
+# --hard 会丢弃目标 Commit 之后的本地提交，以及受影响文件中的未提交修改。执行前建议先备份。
+git reset --hard b234567 
 ```
