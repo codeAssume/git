@@ -22,13 +22,13 @@ flowchart LR
 git config --list
 ```
 
-你的工作目录下的每个文件都不外乎这两种状态：**已跟踪** 或 **未跟踪**。
+你的工作目录下的每个文件都不外乎这<u>两种状态</u>：**<u><span style="color:#e64340">已跟踪</span></u>**或**<u><span style="color:#e64340">未跟踪</span></u>**。
 
 <img title="" src="https://git-scm.com/book/zh/v2/images/lifecycle.png" alt="" width="625" data-align="inline" />
 
-查看文件状态 Cheeking the Status of your files
+**查看文件状态 Cheeking the Status of your files**
 
-```bash
+```shell
 git status
 ```
 
@@ -36,4 +36,36 @@ git status
 
 `.gitignore` 忽略文件
 
-跳过暂存区 Skipping the Staging Area
+**提交更新**
+
+```shell
+git commit -m "第一次提交"
+```
+
+**跳过暂存区 Skipping the Staging Area**
+
+`git commit -a` git 会自动把已经追踪过的文件暂存起来一并提交, 从而跳过`git add`步骤
+
+```shell
+git commit -a -m "第二次提交"
+```
+
+**移除文件** （确切地说，是从暂存区域移除）
+
+```shell
+git rm README.md
+```
+
+**查看提交历史**
+
+```shell
+git log
+```
+
+**撤销操作**
+
+```shell
+git commit --amend
+```
+
+test
