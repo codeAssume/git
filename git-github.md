@@ -22,7 +22,7 @@ flowchart LR
 git config --list
 ```
 
-你的工作目录下的每个文件都不外乎这<u>两种状态</u>：**<u><span style="color:#e64340">已跟踪</span></u>**或**<u><span style="color:#e64340">未跟踪</span></u>**。
+你的工作目录下的每个文件都不外乎这<u>两种状态</u>：**<u><span style="color:#e64340">已跟踪 </span></u>** 或 **<u><span style="color:#e64340">未跟踪</span></u>**。
 
 <img title="" src="https://git-scm.com/book/zh/v2/images/lifecycle.png" alt="" width="625" data-align="inline" />
 
@@ -99,7 +99,7 @@ shortname 是指定短写的 url 代指
 **推送到远程仓库**
 
 ```shell
-git push
+git push <remote> <branch>
 ```
 
 **版本回滚**
