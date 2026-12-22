@@ -108,3 +108,9 @@ git push
 # --hard 会丢弃目标 Commit 之后的本地提交，以及受影响文件中的未提交修改。执行前建议先备份。
 git reset --hard b234567 
 ```
+
+**从远程仓库拉取到本地仓库**
+
+```shell
+git pull <remote> <branch>
+```
