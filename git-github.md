@@ -22,7 +22,7 @@ flowchart LR
 git config --list
 ```
 
-你的工作目录下的每个文件都不外乎这<u>两种状态</u>：**<u><span style="color:#e64340">已跟踪 </span></u>** 或 **<u><span style="color:#e64340">未跟踪</span></u>**。
+你的工作目录下的每个文件都不外乎这<u>两种状态</u>：**已跟踪**或**未跟踪**。
 
 <img title="" src="https://git-scm.com/book/zh/v2/images/lifecycle.png" alt="" width="625" data-align="inline" />
 
@@ -91,7 +91,7 @@ git remote
 **添加远程仓库**
 
 ```shell
-git remote add <shortname> <url> 
+git remote add <shortname> <url>
 ```
 
 shortname 是指定短写的 url 代指
@@ -106,7 +106,7 @@ git push <remote> <branch>
 
 ```shell
 # --hard 会丢弃目标 Commit 之后的本地提交，以及受影响文件中的未提交修改。执行前建议先备份。
-git reset --hard b234567 
+git reset --hard b234567
 ```
 
 **从远程仓库拉取到本地仓库**
